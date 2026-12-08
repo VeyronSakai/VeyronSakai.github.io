@@ -82,6 +82,22 @@ export const privacyGames: PrivacyGame[] = [
         },
         lastUpdated: "2026-11-24",
     },
+    {
+        slug: "calico-cat-inn",
+        title: {
+            ja: "三毛猫と湯けむりの宿",
+            en: "Calico Cat Inn",
+            "zh-Hans": "三花猫与热气腾腾的温泉旅馆",
+            "zh-Hant": "三花貓與熱氣騰騰的溫泉旅館",
+            ko: "삼색 고양이와 김 서린 온천 여관",
+            fr: "L'onsen du chat",
+            de: "Die Katzentherme",
+            es: "Termas de la gata",
+            it: "Terme della gatta",
+            "pt-BR": "Termas da gata",
+        },
+        lastUpdated: "2026-12-09",
+    },
 ];
 
 // slug から該当ゲームを引く。未登録なら undefined。
