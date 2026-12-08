@@ -1,6 +1,6 @@
 # Política de privacidad
 
-Esta política de privacidad describe cómo Yuki Sakai («el Desarrollador») trata la información de los usuarios en la aplicación «Termas de la gata» («la Aplicación»).
+Esta política de privacidad describe cómo Yuki Sakai («el Desarrollador») trata la información de los usuarios en la aplicación «Calico Onsen» («la Aplicación»).
 
 ## 1. Información que recopila el Desarrollador
 

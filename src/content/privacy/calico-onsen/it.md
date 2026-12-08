@@ -1,6 +1,6 @@
 # Informativa sulla privacy
 
-La presente informativa sulla privacy descrive come Yuki Sakai («lo Sviluppatore») tratta le informazioni degli utenti nell'app «Terme della gatta» («l'App»).
+La presente informativa sulla privacy descrive come Yuki Sakai («lo Sviluppatore») tratta le informazioni degli utenti nell'app «Calico Onsen» («l'App»).
 
 ## 1. Informazioni raccolte dallo Sviluppatore
 

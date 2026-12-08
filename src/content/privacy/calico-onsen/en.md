@@ -1,6 +1,6 @@
 # Privacy Policy
 
-This Privacy Policy describes how Yuki Sakai ("the Developer") handles user information in the app "Calico Cat Inn" ("the App").
+This Privacy Policy describes how Yuki Sakai ("the Developer") handles user information in the app "Calico Onsen" ("the App").
 
 ## 1. Information the Developer Collects
 
