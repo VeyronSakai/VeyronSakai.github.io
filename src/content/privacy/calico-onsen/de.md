@@ -1,6 +1,6 @@
 # Datenschutzerklärung
 
-Diese Datenschutzerklärung beschreibt, wie Yuki Sakai („der Entwickler“) mit Nutzerinformationen in der App „Die Katzentherme“ („die App“) umgeht.
+Diese Datenschutzerklärung beschreibt, wie Yuki Sakai („der Entwickler“) mit Nutzerinformationen in der App „Calico Onsen“ („die App“) umgeht.
 
 ## 1. Vom Entwickler erhobene Informationen
 
