@@ -12,7 +12,7 @@ L'App salva i tuoi progressi di gioco e le tue impostazioni solo sul tuo disposi
 
 ## 3. Pubblicità
 
-L'App mostra pubblicità video solo quando scegli di guardarne una per vedere un suggerimento o per aggiungere uno spazio per foto o note. La pubblicità è fornita tramite Google AdMob, un servizio di Google LLC.
+L'App mostra pubblicità video solo quando scegli di guardarne una per vedere un suggerimento, per aggiungere uno spazio per foto o note o per saltare un puzzle scorrevole. La pubblicità è fornita tramite Google AdMob, un servizio di Google LLC.
 
 Per pubblicare annunci, misurarne il rendimento e prevenire le frodi, Google AdMob raccoglie automaticamente le seguenti informazioni e le invia a Google:
 

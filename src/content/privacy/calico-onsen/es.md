@@ -12,7 +12,7 @@ La Aplicación guarda tu progreso y tus ajustes únicamente en tu dispositivo. E
 
 ## 3. Publicidad
 
-La Aplicación muestra anuncios en vídeo solo cuando eliges ver uno para ver una pista o para añadir un espacio para fotos o notas. Los anuncios se sirven mediante Google AdMob, un servicio de Google LLC.
+La Aplicación muestra anuncios en vídeo solo cuando eliges ver uno para ver una pista, para añadir un espacio para fotos o notas o para saltar un puzle deslizante. Los anuncios se sirven mediante Google AdMob, un servicio de Google LLC.
 
 Para servir anuncios, medir su rendimiento y prevenir el fraude, Google AdMob recopila automáticamente la siguiente información y la envía a Google:
 
