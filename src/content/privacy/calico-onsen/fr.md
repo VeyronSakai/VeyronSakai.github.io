@@ -12,7 +12,7 @@ L'Application enregistre votre progression et vos paramètres uniquement sur vot
 
 ## 3. Publicité
 
-L'Application affiche des publicités vidéo uniquement lorsque vous choisissez d'en regarder une pour voir un indice ou pour ajouter un emplacement de photo ou de note. Les publicités sont diffusées par Google AdMob, un service de Google LLC.
+L'Application affiche des publicités vidéo uniquement lorsque vous choisissez d'en regarder une pour voir un indice, pour ajouter un emplacement de photo ou de note, ou pour passer un taquin. Les publicités sont diffusées par Google AdMob, un service de Google LLC.
 
 Afin de diffuser des publicités, d'en mesurer les performances et de prévenir la fraude, Google AdMob collecte automatiquement les informations suivantes et les envoie à Google :
 

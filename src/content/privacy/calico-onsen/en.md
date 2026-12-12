@@ -12,7 +12,7 @@ The App stores your game progress and settings only on your device. This data is
 
 ## 3. Advertising
 
-The App shows video ads only when you choose to watch one to see a hint or to add a slot for photos or notes. Ads are served by Google AdMob, provided by Google LLC.
+The App shows video ads only when you choose to watch one to see a hint, to add a slot for photos or notes, or to skip a sliding puzzle. Ads are served by Google AdMob, provided by Google LLC.
 
 To serve ads, measure ad performance, and prevent fraud, Google AdMob automatically collects the following information and sends it to Google:
 

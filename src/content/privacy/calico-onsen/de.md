@@ -12,7 +12,7 @@ Die App speichert Ihren Spielfortschritt und Ihre Einstellungen ausschließlich 
 
 ## 3. Werbung
 
-Die App zeigt Videowerbung nur dann an, wenn Sie sich entscheiden, eine Werbung anzusehen, um einen Tipp zu erhalten oder einen weiteren Platz für Fotos oder Notizen freizuschalten. Die Werbung wird über Google AdMob, einen Dienst der Google LLC, ausgeliefert.
+Die App zeigt Videowerbung nur dann an, wenn Sie sich entscheiden, eine Werbung anzusehen, um einen Tipp zu erhalten, einen weiteren Platz für Fotos oder Notizen freizuschalten oder ein Schiebepuzzle zu überspringen. Die Werbung wird über Google AdMob, einen Dienst der Google LLC, ausgeliefert.
 
 Zur Auslieferung von Werbung, zur Messung der Werbeleistung und zur Betrugsprävention erhebt Google AdMob automatisch die folgenden Informationen und übermittelt sie an Google:
 

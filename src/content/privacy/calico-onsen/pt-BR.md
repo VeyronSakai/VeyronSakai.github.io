@@ -12,7 +12,7 @@ O App salva o seu progresso no jogo e as suas configurações apenas no seu disp
 
 ## 3. Publicidade
 
-O App exibe anúncios em vídeo somente quando você escolhe assistir a um para ver uma dica ou para adicionar um espaço para fotos ou notas. Os anúncios são veiculados pelo Google AdMob, um serviço da Google LLC.
+O App exibe anúncios em vídeo somente quando você escolhe assistir a um para ver uma dica, para adicionar um espaço para fotos ou notas ou para pular um quebra-cabeça deslizante. Os anúncios são veiculados pelo Google AdMob, um serviço da Google LLC.
 
 Para veicular anúncios, medir o desempenho deles e prevenir fraudes, o Google AdMob coleta automaticamente as seguintes informações e as envia ao Google:
 
