@@ -98,6 +98,22 @@ export const privacyGames: PrivacyGame[] = [
         },
         lastUpdated: "2026-12-09",
     },
+    {
+        slug: "canopy",
+        title: {
+            ja: "Canopy",
+            en: "Canopy",
+            "zh-Hans": "Canopy",
+            "zh-Hant": "Canopy",
+            ko: "Canopy",
+            fr: "Canopy",
+            de: "Canopy",
+            es: "Canopy",
+            it: "Canopy",
+            "pt-BR": "Canopy",
+        },
+        lastUpdated: "2026-12-20",
+    },
 ];
 
 // slug から該当ゲームを引く。未登録なら undefined。
