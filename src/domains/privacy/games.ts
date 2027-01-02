@@ -130,6 +130,12 @@ export const privacyGames: PrivacyGame[] = [
         },
         lastUpdated: "2027-01-02",
     },
+    {
+        // ゲームではなく、AdMob の収益を読み取る開発者用のツール。Google の OAuth 同意画面からリンクする。
+        slug: "store-analytics",
+        title: {ja: "StoreAnalytics", en: "StoreAnalytics"},
+        lastUpdated: "2027-01-02",
+    },
 ];
 
 // slug から該当ゲームを引く。未登録なら undefined。
