@@ -114,6 +114,22 @@ export const privacyGames: PrivacyGame[] = [
         },
         lastUpdated: "2026-12-20",
     },
+    {
+        slug: "beacon",
+        title: {
+            ja: "Beacon",
+            en: "Beacon",
+            "zh-Hans": "Beacon",
+            "zh-Hant": "Beacon",
+            ko: "Beacon",
+            fr: "Beacon",
+            de: "Beacon",
+            es: "Beacon",
+            it: "Beacon",
+            "pt-BR": "Beacon",
+        },
+        lastUpdated: "2027-01-02",
+    },
 ];
 
 // slug から該当ゲームを引く。未登録なら undefined。
